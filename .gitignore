@@ -1,0 +1,53 @@
+# 수업 라이브 코드
+live_codes/
+
+# 명세서 관련 파일
+*관통명세서*.pdf
+명세서_분석.md
+README-참고용.md
+
+# 원본 skeleton (참고용 — 필요한 코드만 가져와서 사용)
+skeleton/
+
+# 보안: GMS_KEY 등 환경변수 (NF702)
+#   .env.local, .env.prod 같은 변형도 막고, 키 없는 예시 파일만 올린다
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python / 가상환경
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django 실행 산출물
+#   media/ : F707 업로드 사진(uploads/), F712 생성 이미지(images/)
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# 로그 / 임시 파일 (F706 GMS 오류 로그를 파일로 남길 경우 대비)
+*.log
+*.tmp
+
+# 테스트용으로 받은 오디오 / base64 덤프 (F711, F705)
+*.mp3
+*.b64
+
+# IDE / 에디터
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
